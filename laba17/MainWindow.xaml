@@ -1,0 +1,18 @@
+﻿<Window x:Class="laba17.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:laba17"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Background="#F4F6F7">
+        <StackPanel VerticalAlignment="Center" Margin="30">
+            <TextBlock Text="Лабораторная работа №17: Трансформации" 
+                       FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,25" Foreground="#2C3E50"/>
+
+            <Button Content="Открыть Задание 1 (Масштабирование ЛР 17)" Height="35" Margin="0,0,0,10" Click="BtnTask1_Click"/>
+            <Button Content="Открыть Задание 2 (Текстовый редактор БЕЗ C#)" Height="40" FontWeight="Bold" Background="#9B59B6" Foreground="White" Click="BtnTask2_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
